@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة التحكم | برنامج إدارة المحل</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    </head>
+<body>
+    <div class="app-container">
+        
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <img src="https://via.placeholder.com/50/2c3e50/ffffff?text=Logo" alt="شعار المحل" class="logo">
+                <h2>اسم المحل</h2>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="active">
+                        <a href="index.html"><i class="fa-solid fa-house"></i> <span>الرئيسية</span></a>
+                    </li>
+                    <li>
+                        <a href="pages/products.html"><i class="fa-solid fa-boxes-stacked"></i> <span>المنتجات</span></a>
+                    </li>
+                    <li>
+                        <a href="pages/inventory.html"><i class="fa-solid fa-warehouse"></i> <span>المخزون</span></a>
+                    </li>
+                    <li>
+                        <a href="pages/sales.html"><i class="fa-solid fa-chart-line"></i> <span>المبيعات</span></a>
+                    </li>
+                    <li>
+                        <a href="pages/new-invoice.html"><i class="fa-solid fa-file-invoice-dollar"></i> <span>فاتورة جديدة (كاشير)</span></a>
+                    </li>
+                    <li>
+                        <a href="pages/customers.html"><i class="fa-solid fa-users"></i> <span>العملاء</span></a>
+                    </li>
+                    <li>
+                        <a href="pages/suppliers.html"><i class="fa-solid fa-truck-moving"></i> <span>الموردين</span></a>
+                    </li>
+                    <li>
+                        <a href="pages/reports.html"><i class="fa-solid fa-chart-pie"></i> <span>التقارير</span></a>
+                    </li>
+                    <li>
+                        <a href="pages/settings.html"><i class="fa-solid fa-gear"></i> <span>الإعدادات</span></a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            
+            <header class="top-header">
+                <div class="header-right">
+                    <button id="toggle-btn" class="menu-btn"><i class="fa-solid fa-bars"></i></button>
+                    <h1 class="page-title">لوحة التحكم (Dashboard)</h1>
+                </div>
+                
+                <div class="header-left">
+                    <div class="notifications">
+                        <i class="fa-solid fa-bell"></i>
+                        <span class="badge">3</span>
+                    </div>
+                    <div class="user-profile">
+                        <img src="https://via.placeholder.com/40/3498db/ffffff?text=U" alt="المستخدم" class="avatar">
+                        <div class="user-info">
+                            <span class="user-name">أحمد محمد</span>
+                            <span class="user-role">مدير النظام</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <div class="content-wrapper">
+                
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon primary"><i class="fa-solid fa-box"></i></div>
+                        <div class="stat-details">
+                            <h3>إجمالي المنتجات</h3>
+                            <p class="stat-number">1,240</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon success"><i class="fa-solid fa-check-circle"></i></div>
+                        <div class="stat-details">
+                            <h3>في المخزون</h3>
+                            <p class="stat-number">1,150</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card danger">
+                        <div class="stat-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                        <div class="stat-details">
+                            <h3>أوشكت على النفاد</h3>
+                            <p class="stat-number">12</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon info"><i class="fa-solid fa-money-bill-trend-up"></i></div>
+                        <div class="stat-details">
+                            <h3>إجمالي المبيعات</h3>
+                            <p class="stat-number">45,000 ج.م</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon warning"><i class="fa-solid fa-receipt"></i></div>
+                        <div class="stat-details">
+                            <h3>عدد الفواتير</h3>
+                            <p class="stat-number">320</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon purple"><i class="fa-solid fa-users"></i></div>
+                        <div class="stat-details">
+                            <h3>عدد العملاء</h3>
+                            <p class="stat-number">185</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tables-grid">
+                    
+                    <div class="dashboard-table-card">
+                        <div class="card-header">
+                            <h2>آخر عمليات البيع</h2>
+                            <a href="pages/sales.html" class="btn-link">عرض الكل <i class="fa-solid fa-arrow-left"></i></a>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>رقم الفاتورة</th>
+                                        <th>العميل</th>
+                                        <th>التاريخ</th>
+                                        <th>الإجمالي</th>
+                                        <th>الحالة</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>#INV-1001</td>
+                                        <td>شركة الأمل</td>
+                                        <td>2026-08-23</td>
+                                        <td>1,200 ج.م</td>
+                                        <td><span class="status-badge paid">مدفوع</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#INV-1002</td>
+                                        <td>محمود علي</td>
+                                        <td>2026-08-23</td>
+                                        <td>450 ج.م</td>
+                                        <td><span class="status-badge paid">مدفوع</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#INV-1003</td>
+                                        <td>سارة حسن</td>
+                                        <td>2026-08-22</td>
+                                        <td>3,100 ج.م</td>
+                                        <td><span class="status-badge pending">آجل</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-table-card">
+                        <div class="card-header">
+                            <h2>تنبيهات المخزون</h2>
+                            <a href="pages/inventory.html" class="btn-link">إدارة المخزون <i class="fa-solid fa-arrow-left"></i></a>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>المنتج</th>
+                                        <th>الكود</th>
+                                        <th>الكمية</th>
+                                        <th>إجراء</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>شاشة سامسونج 32 بوصة</td>
+                                        <td>SAM-32</td>
+                                        <td><span class="qty-badge low">2</span></td>
+                                        <td><a href="pages/add-stock.html" class="action-btn"><i class="fa-solid fa-plus"></i> إضافة</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td>لوحة مفاتيح ميكانيكية</td>
+                                        <td>KB-01</td>
+                                        <td><span class="qty-badge empty">0</span></td>
+                                        <td><a href="pages/add-stock.html" class="action-btn"><i class="fa-solid fa-plus"></i> إضافة</a></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

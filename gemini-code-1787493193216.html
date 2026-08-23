@@ -1,0 +1,120 @@
+<!-- 5. صفحة المخزون -->
+            <section id="inventory" class="page">
+                <div class="header-title">
+                    <h2>إدارة ومتابعة المخزون</h2>
+                    <button class="btn btn-primary" onclick="navigate('add-stock')">+ إذن إضافة مخزون جديد</button>
+                </div>
+
+                <!-- إحصائيات سريعة لحالة المخزون -->
+                <div class="grid-cards" style="margin-bottom: 20px;">
+                    <div class="card stat-card" style="padding: 15px;">
+                        <h3 style="font-size: 0.9rem;">إجمالي الأصناف</h3>
+                        <div class="value" style="font-size: 1.6rem; color: var(--dark);">342</div>
+                    </div>
+                    <div class="card stat-card" style="padding: 15px;">
+                        <h3 style="font-size: 0.9rem;">إجمالي القطع بالمخزن</h3>
+                        <div class="value" style="font-size: 1.6rem; color: var(--primary);">1,850</div>
+                    </div>
+                    <div class="card stat-card" style="padding: 15px;">
+                        <h3 style="font-size: 0.9rem;">منتجات قاربت على النفاد</h3>
+                        <div class="value" style="font-size: 1.6rem; color: var(--warning);">5</div>
+                    </div>
+                    <div class="card stat-card" style="padding: 15px;">
+                        <h3 style="font-size: 0.9rem;">منتجات نفدت تماماً</h3>
+                        <div class="value" style="font-size: 1.6rem; color: var(--danger);">3</div>
+                    </div>
+                </div>
+
+                <!-- فلاتر البحث والفلترة حسب حالة المخزون -->
+                <div class="card">
+                    <div class="form-grid" style="align-items: end;">
+                        <div class="form-group">
+                            <label>بحث في المخزون</label>
+                            <input type="text" placeholder="اسم المنتج أو الكود...">
+                        </div>
+                        <div class="form-group">
+                            <label>التصنيف</label>
+                            <select>
+                                <option value="all">جميع التصنيفات</option>
+                                <option value="electronics">أجهزة إلكترونية</option>
+                                <option value="accessories">إكسسوارات</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>حالة المخزون</label>
+                            <select>
+                                <option value="all">عرض الكل</option>
+                                <option value="low">قارب على النفاد فقط</option>
+                                <option value="out">نفد تماماً فقط</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <button class="btn btn-secondary" style="width: 100%; height: 42px;">🔍 تصفية</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- جدول تفاصيل المخزون -->
+                <div class="card">
+                    <div class="table-responsive">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>الكود</th>
+                                    <th>اسم المنتج</th>
+                                    <th>التصنيف</th>
+                                    <th>الكمية الحالية</th>
+                                    <th>الحد الأدنى</th>
+                                    <th>حالة المخزون</th>
+                                    <th>إجراءات سريعة</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>1000124</strong></td>
+                                    <td>ماوس وايرلس لوجيتيك</td>
+                                    <td>إكسسوارات</td>
+                                    <td><strong style="color: var(--warning);">3</strong></td>
+                                    <td>5</td>
+                                    <td><span class="badge badge-warning">قارب على النفاد</span></td>
+                                    <td>
+                                        <button class="btn btn-primary" style="padding: 5px 10px; font-size: 0.8rem;" onclick="navigate('add-stock')">+ توريد كمية</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><strong>1000125</strong></td>
+                                    <td>كيبورد ميكانيكي جيمنج</td>
+                                    <td>إكسسوارات</td>
+                                    <td><strong style="color: var(--danger);">0</strong></td>
+                                    <td>2</td>
+                                    <td><span class="badge badge-danger">نفد من المخزون</span></td>
+                                    <td>
+                                        <button class="btn btn-primary" style="padding: 5px 10px; font-size: 0.8rem;" onclick="navigate('add-stock')">+ توريد كمية</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><strong>1000123</strong></td>
+                                    <td>لابتوب ديل إكس بي إس 13</td>
+                                    <td>أجهزة إلكترونية</td>
+                                    <td><strong style="color: var(--success);">12</strong></td>
+                                    <td>3</td>
+                                    <td><span class="badge badge-success">متوفر بحالة جيدة</span></td>
+                                    <td>
+                                        <button class="btn btn-primary" style="padding: 5px 10px; font-size: 0.8rem;" onclick="navigate('add-stock')">+ توريد كمية</button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- الترقيم -->
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 20px; border-top: 1px solid var(--border); padding-top: 15px;">
+                        <span style="color: var(--text-muted); font-size: 0.9rem; font-weight: bold;">إجمالي الأصناف المعروضة: 3 من 342</span>
+                        <div style="display: flex; gap: 5px;">
+                            <button class="btn btn-secondary" style="padding: 5px 12px; background-color: #e2e8f0; color: #64748b; cursor: not-allowed;">السابق</button>
+                            <button class="btn btn-primary" style="padding: 5px 12px;">1</button>
+                            <button class="btn btn-secondary" style="padding: 5px 12px;">التالي</button>
+                        </div>
+                    </div>
+                </div>
+            </section>

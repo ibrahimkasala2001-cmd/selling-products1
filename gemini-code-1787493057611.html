@@ -1,0 +1,77 @@
+<!-- 3. صفحة إضافة منتج -->
+            <section id="add-product" class="page">
+                <div class="header-title">
+                    <h2>إضافة منتج جديد</h2>
+                    <button class="btn btn-secondary" onclick="navigate('products')">عودة للمنتجات</button>
+                </div>
+
+                <div class="card" style="max-width: 900px; margin: 0 auto;">
+                    <form onsubmit="event.preventDefault(); alert('تم حفظ المنتج بنجاح!'); navigate('products');">
+                        
+                        <!-- القسم الأول: المعلومات الأساسية -->
+                        <h3 style="margin-bottom: 15px; color: var(--primary); font-size: 1.1rem; border-bottom: 1px solid var(--border); padding-bottom: 8px;">المعلومات الأساسية</h3>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>اسم المنتج <span style="color: var(--danger);">*</span></label>
+                                <input type="text" placeholder="مثال: لابتوب ديل إكس بي إس" required>
+                            </div>
+                            <div class="form-group">
+                                <label>الكود أو الباركود</label>
+                                <input type="text" placeholder="أدخل كود المنتج أو مسح الباركود">
+                            </div>
+                            <div class="form-group">
+                                <label>التصنيف <span style="color: var(--danger);">*</span></label>
+                                <select required>
+                                    <option value="">اختر التصنيف...</option>
+                                    <option value="electronics">أجهزة إلكترونية</option>
+                                    <option value="accessories">إكسسوارات</option>
+                                    <option value="spare-parts">قطع غيار</option>
+                                    <option value="other">أخرى</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- القسم الثاني: الأسعار والمخزون -->
+                        <h3 style="margin: 20px 0 15px 0; color: var(--primary); font-size: 1.1rem; border-bottom: 1px solid var(--border); padding-bottom: 8px;">الأسعار والمخزون</h3>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>سعر الشراء (ج.م)</label>
+                                <input type="number" step="0.01" placeholder="0.00">
+                            </div>
+                            <div class="form-group">
+                                <label>سعر البيع (ج.م) <span style="color: var(--danger);">*</span></label>
+                                <input type="number" step="0.01" placeholder="0.00" required>
+                            </div>
+                            <div class="form-group">
+                                <label>الكمية الافتتاحية الحالية</label>
+                                <input type="number" placeholder="0" value="0">
+                            </div>
+                            <div class="form-group">
+                                <label>الحد الأدنى للمخزون (للتنبيه)</label>
+                                <input type="number" placeholder="مثال: 5" value="2">
+                            </div>
+                        </div>
+
+                        <!-- القسم الثالث: الوسائط والتفاصيل الإضافية -->
+                        <h3 style="margin: 20px 0 15px 0; color: var(--primary); font-size: 1.1rem; border-bottom: 1px solid var(--border); padding-bottom: 8px;">الوسائط والوصف</h3>
+                        <div class="form-grid">
+                            <div class="form-group" style="grid-column: 1 / -1;">
+                                <label>صورة المنتج</label>
+                                <input type="file" accept="image/*" style="padding: 7px;">
+                                <small style="color: var(--text-muted); display: block; margin-top: 5px;">يمكن رفع صور بصيغة JPG أو PNG</small>
+                            </div>
+                            <div class="form-group" style="grid-column: 1 / -1;">
+                                <label>وصف المنتج</label>
+                                <textarea rows="4" placeholder="اكتب تفاصيل ومواصفات المنتج هنا..."></textarea>
+                            </div>
+                        </div>
+
+                        <!-- أزرار الإجراءات -->
+                        <div style="display: flex; gap: 10px; margin-top: 25px; border-top: 1px solid var(--border); padding-top: 20px;">
+                            <button type="submit" class="btn btn-primary" style="padding: 12px 25px; font-size: 1rem;">💾 حفظ المنتج</button>
+                            <button type="button" class="btn btn-secondary" style="padding: 12px 25px; font-size: 1rem;" onclick="navigate('products')">إلغاء</button>
+                        </div>
+
+                    </form>
+                </div>
+            </section>
